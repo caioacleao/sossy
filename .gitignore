@@ -1,0 +1,56 @@
+# macOS
+.DS_Store
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Build directories
+/build/
+/build-no-loop/
+/dist/
+/out/
+
+# CMake and generated build files
+**/CMakeCache.txt
+**/CMakeFiles/
+**/cmake_install.cmake
+**/Makefile
+**/compile_commands.json
+**/Testing/
+
+# Generated binaries and plugin artefacts
+*.a
+*.o
+*.obj
+*.so
+*.dylib
+*.dll
+*.lib
+*.pdb
+*.app
+*.component
+*.vst3
+
+# Logs and archives
+*.log
+*.zip
+
+# Diagnostic outputs
+/loss_diagnostics/
+**/loss_diagnostics/
+**/glitch_diagnostics/
+**/spectrograms/
+**/renders/
+
+# Local audio fixtures
+/teste/*.wav
+/teste/*.aif
+/teste/*.aiff
+/teste/*.flac
+/teste/*.mp3
+/teste/*.m4a
+!/teste/.gitkeep
